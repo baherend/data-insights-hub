@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Researcher services portal architecture preview">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a4a"/><stop offset="1" stop-color="#1f5fbf"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+<text x="40" y="60" font-size="26" font-weight="700">Researcher Services Portal</text>
+<text x="40" y="90" font-size="15" opacity=".8">Sadat Academy · Research &amp; Development Center</text>
+<g fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".4">
+<rect x="40" y="130" width="210" height="80" rx="12"/><rect x="295" y="130" width="210" height="80" rx="12"/><rect x="550" y="130" width="210" height="80" rx="12"/>
+<rect x="40" y="260" width="210" height="80" rx="12"/><rect x="295" y="260" width="210" height="80" rx="12"/><rect x="550" y="260" width="210" height="80" rx="12"/></g>
+<g font-size="16" font-weight="600" text-anchor="middle">
+<text x="145" y="176">Researcher Portal</text><text x="400" y="176">Admin &amp; Cashier</text><text x="655" y="176">Receipt Approval</text>
+<text x="145" y="306">PostgreSQL · Supabase</text><text x="400" y="306">Power BI Dashboard</text><text x="655" y="306">RAG Chatbot</text></g>
+<g font-size="13" text-anchor="middle" opacity=".75"><text x="145" y="196">AR / EN · tracking</text><text x="400" y="196">role-based consoles</text><text x="655" y="196">payment workflow</text>
+<text x="145" y="326">57-table schema</text><text x="400" y="326">KPI reporting</text><text x="655" y="326">official documents</text></g>
+<text x="40" y="410" font-size="14" opacity=".8">Prototype · synthetic data · team of 6</text></g>
+</svg>

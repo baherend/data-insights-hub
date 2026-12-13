@@ -16,9 +16,9 @@ export const translations = {
       greeting: "Hello, I'm",
       name: "Baher Mikhael Habib Azer",
       positioning: "Turning Data Into Decisions.",
-      title: "Junior Data Analyst",
+      title: "AI & Data Analyst",
       summary:
-        "Junior Data Analyst with a background in Psychology and hands-on project experience in data cleaning, exploratory analysis, customer segmentation, and football analytics. I use Python, SQL, Power BI, and Excel to uncover patterns and communicate findings that support informed decisions.",
+        "AI & Data Analyst with a background in Psychology, combining data analytics (SQL, Python, Power BI, Excel) with applied AI (deep learning, computer vision, NLP, and RAG). I lead teams and build end-to-end projects, from cleaning and analyzing data to training models and shipping working apps.",
       differentiator:
         "Combining analytical thinking, behavioral understanding, and clear communication to interpret data in its human and business context.",
       cta_projects: "View Projects",
@@ -38,7 +38,7 @@ export const translations = {
     about: {
       heading: "About Me",
       kicker: "Analytics with a human lens",
-      p1: "I am a Junior Data Analyst with a background in Psychology, focused on exploring data, identifying meaningful patterns, and turning findings into clear insights that support better decisions.",
+      p1: "I am an AI & Data Analyst with a background in Psychology, focused on exploring data, identifying meaningful patterns, and turning findings into clear insights that support better decisions.",
       p2: "My project work spans data cleaning, exploratory data analysis, customer segmentation, SQL database querying, KPI reporting, and dashboard development — from preparing raw data to communicating practical findings.",
       p3: "I use Python (Pandas, NumPy, Matplotlib, Seaborn, and Plotly), SQL, Power BI, and Excel for analysis and visualization. I also have project experience applying machine learning and AI techniques.",
       p4: "My academic background in Psychology, along with experience in behavioral support and children’s skill development, strengthened my ability to observe patterns, track progress, and communicate findings with empathy and clarity.",
@@ -87,9 +87,20 @@ export const translations = {
       kicker: "Analytical work across data, behavior, and support",
       items: [
         {
+          title: "Team Leader, Data & AI Trainee",
+          company: "Sadat Academy for Administrative Sciences",
+          period: "Oct 2026 – Dec 2026",
+          tag: "Team Leadership",
+          bullets: [
+            "Led a team of 6 (5 direct reports) delivering a zero-budget prototype digital platform for the Academy's Center for Research and Development.",
+            "Supervised the researcher platform, the unified 57-table PostgreSQL schema with Power BI reporting, and the security and quality standards.",
+            "Supervised the team members who built the RAG chatbot for researchers' publishing questions.",
+          ],
+        },
+        {
           title: "Data Analysis & Applied AI Trainee",
           company: "Digital Pioneers Initiative / Digilians",
-          period: "Dec 2025 – Present",
+          period: "Dec 2025 – Dec 2026",
           tag: "Training / Scholarship",
           bullets: [
             "Building relational databases with SQL Server and writing complex queries (joins, aggregations, window functions).",
@@ -134,6 +145,35 @@ export const translations = {
       kicker: "Data analytics, business intelligence, and applied AI case studies",
       labels: { problem: "Problem", built: "Project overview", capabilities: "Key capabilities", tech: "Technology", repo: "View on GitHub", noRepo: "No public repository" },
       items: [
+        {
+          "category": "AI & Data · Team Leadership · Prototype",
+          "title": "Researcher Services Portal: Sadat Academy Research Center",
+          "image": "/project-previews/sadat-academy.svg",
+          "imageAlt": "Architecture preview of the researcher services portal",
+          "subtitle": "Team Leader · team of 6 · Consulting, Research & Development Center · prototype on synthetic data",
+          "problem": "The research center's refereeing and publishing services ran on paper and in person, with no unified data model and no way for researchers to track their requests.",
+          "built": "Led a six-member team (five direct reports) building a zero-budget prototype digital platform for the Academy's Center for Research and Development. I supervised the overall researcher platform: a bilingual (Arabic/English) portal with request tracking, payment-receipt upload and approval, and admin and cashier consoles, backed by a unified 57-table PostgreSQL (Supabase) schema with Power BI reporting. I set the security and quality standards, including encryption of national ID and passport data, admin MFA, audit logging, and automated database and end-to-end tests in CI. Team members built a RAG chatbot under my supervision that answers researchers' questions about publishing procedures from the center's official documents. The prototype runs on a test environment with synthetic data.",
+          "capabilities": [
+            "Led a team of 6 from planning to documentation",
+            "Bilingual researcher portal with request tracking",
+            "Payment-receipt approval with admin and cashier consoles",
+            "Unified 57-table PostgreSQL schema and Power BI reporting",
+            "Security and quality standards (encryption, MFA, audit logging, CI tests)",
+            "RAG chatbot built by the team under my supervision"
+          ],
+          "tech": [
+            "PostgreSQL",
+            "Supabase",
+            "React",
+            "TypeScript",
+            "Power BI",
+            "GitHub Actions",
+            "Python",
+            "RAG"
+          ],
+          "github": "",
+          "featured": true
+        },
         {
           "category": "Data Analytics",
           "title": "Retail E-Commerce Sales Analysis & Customer Segmentation",
@@ -304,7 +344,7 @@ export const translations = {
       heading: "Education",
       kicker: "Data training built on a behavioral science foundation",
       items: [
-        { degree: "Data Analysis & Applied Artificial Intelligence", school: "Digital Pioneers — Digilians Scholarship · MCIT & Egyptian Military Academy", year: "Dec 2025 – Expected Nov 2026", note: "Intensive applied training in SQL, Python, Power BI, statistics, and machine learning." },
+        { degree: "Data Analysis & Applied Artificial Intelligence", school: "Digital Pioneers — Digilians Scholarship · MCIT & Egyptian Military Academy", year: "Dec 2025 – Dec 2026", note: "Intensive applied training in SQL, Python, Power BI, statistics, and machine learning." },
         { degree: "Bachelor of Arts in Psychology", school: "Alexandria University", year: "2019", note: "Foundation for behavioral analysis, human-centered data thinking, and research methods." },
         { degree: "Cognitive Behavioral Therapy Diploma", school: "Wataneya Institute", year: "2019", note: "Structured assessment and progress tracking through measurable behavioral indicators." },
       ],
@@ -324,12 +364,12 @@ export const translations = {
     },
     contact: {
       heading: "Get In Touch",
-      kicker: "Open to Junior Data Analyst, Data Analyst and BI opportunities",
+      kicker: "Open to AI Engineer, Data Analyst and BI opportunities",
       blurb: "The fastest way to reach me is email or LinkedIn. I usually reply within a day.",
       emailCta: "Email Me",
       whatsappCta: "WhatsApp",
     },
-    footer: { rights: "All rights reserved.", quickLinks: "Quick Links", contactInfo: "Contact Info", tagline: "Junior Data Analyst • Data Analytics • Business Intelligence" },
+    footer: { rights: "All rights reserved.", quickLinks: "Quick Links", contactInfo: "Contact Info", tagline: "AI & Data Analyst • Data Analytics • Applied AI" },
   },
   ar: {
     nav: {
@@ -346,9 +386,9 @@ export const translations = {
       greeting: "مرحباً، أنا",
       name: "باهر ميخائيل حبيب عازر",
       positioning: "أحوّل البيانات إلى قرارات.",
-      title: "محلل بيانات مبتدئ",
+      title: "محلل بيانات وذكاء اصطناعي",
       summary:
-        "محلل بيانات مبتدئ بخلفية أكاديمية في علم النفس وخبرة عملية من خلال مشروعات في تنظيف البيانات وتحليلها استكشافياً وتقسيم العملاء وتحليلات كرة القدم. أستخدم Python و SQL و Power BI و Excel لاكتشاف الأنماط وعرض النتائج التي تدعم اتخاذ قرارات أفضل.",
+        "محلل بيانات وذكاء اصطناعي بخلفية أكاديمية في علم النفس، أجمع بين تحليل البيانات (SQL وPython وPower BI وExcel) والذكاء الاصطناعي التطبيقي (التعلم العميق والرؤية الحاسوبية ومعالجة اللغة وRAG). أقود الفرق وأبني مشروعات متكاملة، من تنظيف البيانات وتحليلها إلى تدريب النماذج وإطلاق تطبيقات تعمل.",
       differentiator:
         "أجمع بين التفكير التحليلي وفهم السلوك البشري والقدرة على التواصل الواضح لتفسير البيانات في سياقها الإنساني والعملي.",
       cta_projects: "استعرض المشاريع",
@@ -368,7 +408,7 @@ export const translations = {
     about: {
       heading: "عني",
       kicker: "تحليلات بمنظور إنساني",
-      p1: "أنا محلل بيانات مبتدئ بخلفية أكاديمية في علم النفس، أركز على استكشاف البيانات واكتشاف الأنماط وتحويل النتائج إلى رؤى واضحة تدعم اتخاذ قرارات أفضل.",
+      p1: "أنا محلل بيانات وذكاء اصطناعي بخلفية أكاديمية في علم النفس، أركز على استكشاف البيانات واكتشاف الأنماط وتحويل النتائج إلى رؤى واضحة تدعم اتخاذ قرارات أفضل.",
       p2: "تشمل مشروعاتي تنظيف البيانات وتحليلها استكشافياً وتقسيم العملاء والاستعلام عن قواعد البيانات باستخدام SQL وإعداد تقارير مؤشرات الأداء وتطوير لوحات المعلومات، بدايةً من تجهيز البيانات الخام وحتى عرض النتائج العملية.",
       p3: "أستخدم Python (Pandas و NumPy و Matplotlib و Seaborn و Plotly) و SQL و Power BI و Excel في التحليل والتصور البياني، ولدي أيضاً خبرة من خلال المشروعات في تطبيق تقنيات التعلم الآلي والذكاء الاصطناعي.",
       p4: "دراستي لعلم النفس وخبرتي في الدعم السلوكي وتنمية مهارات الأطفال عززت قدرتي على ملاحظة الأنماط ومتابعة التقدم والتواصل بوضوح واهتمام.",
@@ -393,6 +433,35 @@ export const translations = {
       kicker: "مشروعات في تحليل البيانات وذكاء الأعمال والذكاء الاصطناعي التطبيقي",
       labels: { problem: "المشكلة", built: "نظرة عامة على المشروع", capabilities: "أهم القدرات", tech: "التقنيات", repo: "عرض على GitHub", noRepo: "لا يوجد مستودع عام" },
       items: [
+        {
+          "category": "ذكاء اصطناعي وبيانات · قيادة فريق · نموذج أولي",
+          "title": "بوابة خدمات الباحثين: مركز البحوث بأكاديمية السادات",
+          "image": "/project-previews/sadat-academy.svg",
+          "imageAlt": "معاينة معمارية لبوابة خدمات الباحثين",
+          "subtitle": "قائد فريق · فريق من 6 أفراد · مركز الاستشارات والبحوث والتطوير · نموذج أولي ببيانات تجريبية",
+          "problem": "كانت خدمات التحكيم والنشر في مركز البحوث تتم ورقياً وبالحضور الشخصي، دون نموذج بيانات موحد ودون وسيلة للباحثين لمتابعة طلباتهم.",
+          "built": "قدت فريقاً من ستة أعضاء (خمسة تحت إشرافي المباشر) لبناء نموذج أولي لمنصة رقمية بدون ميزانية لمركز الاستشارات والبحوث والتطوير بالأكاديمية. أشرفت على منصة الباحثين العامة: بوابة ثنائية اللغة (عربي/إنجليزي) لمتابعة الطلبات ورفع إيصالات الدفع واعتمادها، مع لوحات للإدارة والخزينة، فوق قاعدة بيانات PostgreSQL (Supabase) موحدة من 57 جدولاً مع تقارير Power BI. وضعت معايير الأمان والجودة، ومنها تشفير بيانات الرقم القومي وجواز السفر والتحقق بخطوتين للإدارة وسجل التدقيق واختبارات قاعدة البيانات والاختبارات الشاملة في CI. وبنى أعضاء الفريق تحت إشرافي شات بوت RAG يجيب عن أسئلة الباحثين حول إجراءات النشر من مستندات المركز الرسمية. النموذج الأولي يعمل على بيئة اختبار ببيانات تجريبية.",
+          "capabilities": [
+            "قيادة فريق من 6 أفراد من التخطيط إلى التوثيق",
+            "بوابة باحثين ثنائية اللغة لمتابعة الطلبات",
+            "اعتماد إيصالات الدفع مع لوحات للإدارة والخزينة",
+            "قاعدة بيانات PostgreSQL موحدة من 57 جدولاً وتقارير Power BI",
+            "معايير الأمان والجودة (التشفير وMFA وسجل التدقيق واختبارات CI)",
+            "شات بوت RAG بناه الفريق تحت إشرافي"
+          ],
+          "tech": [
+            "PostgreSQL",
+            "Supabase",
+            "React",
+            "TypeScript",
+            "Power BI",
+            "GitHub Actions",
+            "Python",
+            "RAG"
+          ],
+          "github": "",
+          "featured": true
+        },
         {
           "category": "تحليل البيانات",
           "title": "تحليل مبيعات التجارة الإلكترونية وتقسيم العملاء",
@@ -564,9 +633,20 @@ export const translations = {
       kicker: "عمل تحليلي بين البيانات والسلوك والدعم",
       items: [
         {
+          title: "قائد فريق، متدرب بيانات وذكاء اصطناعي",
+          company: "أكاديمية السادات للعلوم الإدارية",
+          period: "أكتوبر 2026 – ديسمبر 2026",
+          tag: "قيادة فريق",
+          bullets: [
+            "قيادة فريق من 6 أعضاء (5 تحت إشرافي المباشر) لتسليم نموذج أولي لمنصة رقمية بدون ميزانية لمركز الاستشارات والبحوث والتطوير.",
+            "الإشراف على منصة الباحثين وقاعدة بيانات PostgreSQL الموحدة (57 جدولاً) مع تقارير Power BI ومعايير الأمان والجودة.",
+            "الإشراف على أعضاء الفريق الذين بنوا شات بوت RAG للإجابة عن أسئلة الباحثين حول النشر.",
+          ],
+        },
+        {
           title: "متدرب تحليل بيانات وذكاء اصطناعي تطبيقي",
           company: "مبادرة الرواد الرقميين / ديجيليانز",
-          period: "ديسمبر 2025 – الحالي",
+          period: "ديسمبر 2025 – ديسمبر 2026",
           tag: "تدريب / منحة",
           bullets: [
             "بناء قواعد بيانات علائقية باستخدام SQL Server وكتابة استعلامات معقدة.",
@@ -597,164 +677,11 @@ export const translations = {
         },
       ],
     },
-    projects: {
-      heading: "المشاريع المميزة",
-      kicker: "دراسات في تحليل البيانات وذكاء الأعمال والذكاء الاصطناعي التطبيقي",
-      labels: { problem: "المشكلة", built: "نظرة عامة على المشروع", capabilities: "أهم القدرات", tech: "التقنيات", repo: "عرض على GitHub", noRepo: "لا يوجد مستودع عام" },
-      items: [
-        {
-          "category": "ذكاء اصطناعي تطبيقي · متعدد الوسائط",
-          "title": "Interview IQ: نظام ذكاء المقابلات متعدد الوسائط",
-          "subtitle": "مشروع التخرج · إشارات الصوت والنص والصورة",
-          "problem": "تقييم المقابلات يعتمد على انطباعات شخصية بدل إشارات منظمة.",
-          "built": "تطوير منصة ذكاء اصطناعي تدمج إشارات الكلام والنص والصورة في درجات أداء موحدة عبر مسارات منفصلة لمعالجة اللغة والرؤية الحاسوبية والصوت، مع واجهة خلفية بـ FastAPI.",
-          "capabilities": [
-            "دمج إشارات الكلام والنص والصورة",
-            "مسارات معالجة اللغة والرؤية الحاسوبية والصوت",
-            "ضبط نماذج Transformers بتقنية LoRA",
-            "واجهة خلفية FastAPI"
-          ],
-          "tech": [
-            "Python",
-            "PyTorch",
-            "OpenCV",
-            "Librosa",
-            "Transformers",
-            "FastAPI"
-          ],
-          "github": "https://github.com/baherend/InterviewIQ",
-          "featured": true
-        },
-        {
-          "category": "تعلم عميق · رؤية حاسوبية",
-          "title": "نظام كشف العنف من كاميرات المدن الذكية",
-          "subtitle": "تصنيف الفيديو بـ ResNet18 + LSTM",
-          "problem": "المراقبة اليدوية للكاميرات لا تتوسع على مستوى المدينة.",
-          "built": "بناء مصنّف فيديو ResNet18 + LSTM باستخدام PyTorch للفئات: عادي، عنف، مسلح، بدقة اختبار 99.8% على مقاطع الثانية الواحدة الجاهزة، مع تقييم على المقاطع الكاملة (67.1%) لكشف حدود التعميم.",
-          "capabilities": [
-            "تصنيف ثلاثي الفئات",
-            "دقة اختبار 99.8% على مقاطع الثانية الواحدة",
-            "67.1% على المقاطع الكاملة (اختبار التعميم)",
-            "مخطط احتمالات تفاعلي بـ Plotly"
-          ],
-          "tech": [
-            "Python",
-            "PyTorch",
-            "ResNet18",
-            "LSTM",
-            "OpenCV",
-            "scikit-learn",
-            "Plotly"
-          ],
-          "github": "https://github.com/baherend/Smart-City-CCTV-Violence-Detection",
-          "featured": true
-        },
-        {
-          "category": "ذكاء اصطناعي تطبيقي · تحليلات كرة القدم",
-          "title": "نظام RAG لتحليلات كرة القدم",
-          "subtitle": "كأس العالم 2022 · بيانات StatsBomb",
-          "problem": "بيانات أحداث المباريات غنية لكن يصعب استكشافها على غير المتخصصين.",
-          "built": "بناء نظام توليد معزز بالاسترجاع على بيانات StatsBomb لكأس العالم 2022 يتيح طرح أسئلة بلغة طبيعية عن المباريات واللاعبين والفرق.",
-          "capabilities": [
-            "64 مباراة و2,835 وثيقة مفهرسة",
-            "استرجاع هجين",
-            "استرجاع BM25",
-            "تمثيلات متجهة كثيفة",
-            "دمج الترتيب التبادلي",
-            "توجيه الاستعلامات",
-            "ChromaDB",
-            "توليد الردود بنموذج لغوي",
-            "واجهة Streamlit"
-          ],
-          "tech": [
-            "Python",
-            "RAG",
-            "ChromaDB",
-            "BM25",
-            "Embeddings",
-            "Streamlit",
-            "OpenRouter"
-          ],
-          "github": "https://github.com/baherend/Football-Analytics-RAG-FULL",
-          "featured": true
-        },
-        {
-          "category": "تحليل بيانات",
-          "title": "تحليل مبيعات التجارة الإلكترونية",
-          "subtitle": "تحليل استكشافي وتقسيم عملاء ورؤى أعمال",
-          "problem": "فهم محركات الإيرادات وأهم شرائح العملاء وتغير الطلب عبر الزمن.",
-          "built": "مشروع تحليلي متكامل بلغة Python على نحو 542 ألف عملية بيع يغطي تنظيف البيانات والتحليل الاستكشافي وتقسيم العملاء وتحليل سلة المشتريات وأنماط المبيعات عبر الزمن.",
-          "capabilities": [
-            "تحليل نحو 542 ألف عملية",
-            "إزالة 5,268 تكرار وعزل 9,071 مرتجع",
-            "التحليل الاستكشافي",
-            "تقسيم العملاء (3 شرائح)",
-            "تحليل سلة المشتريات",
-            "رؤى الأعمال"
-          ],
-          "tech": [
-            "Python",
-            "Pandas",
-            "NumPy",
-            "Matplotlib",
-            "Seaborn",
-            "Jupyter Notebook"
-          ],
-          "github": "https://github.com/baherend/E-Commerce-Sales-Analysis",
-          "featured": true
-        },
-        {
-          "category": "ذكاء اصطناعي تطبيقي · تحليل الإشارات الصوتية",
-          "title": "Audio Doctor: نموذج مراجعة المكالمات",
-          "subtitle": "مكالمات مراكز الاتصال العربية · أدلة صوتية فقط",
-          "problem": "مراجعة مكالمات خدمة العملاء المسجلة يدوياً بطيئة، ويحتاج قادة الفرق إلى أدلة موضوعية على جودة المكالمة.",
-          "built": "بناء نموذج أولي بـ Streamlit يتيح لقادة فرق مراكز الاتصال مراجعة المكالمات العربية المسجلة اعتماداً على الأدلة الصوتية والزمنية فقط، مع تقارير JSON/PDF قابلة للتصدير.",
-          "capabilities": [
-            "التحقق من قنوات الاستريو",
-            "تحديد النشاط بقياس RMS",
-            "تصنيف النشاط الصوتي بنوافذ زمنية (Wav2Vec2)",
-            "كشف الانتظار والصمت",
-            "مسار معالجة مغطى باختبارات"
-          ],
-          "tech": [
-            "Python",
-            "PyTorch",
-            "Wav2Vec2",
-            "Streamlit",
-            "pytest"
-          ],
-          "github": "https://github.com/baherend/audio-review",
-          "featured": false
-        },
-        {
-          "category": "ذكاء الأعمال",
-          "title": "تحليل وتصور بيانات متكامل",
-          "subtitle": "قاعدة بيانات SQL Server ولوحة Excel",
-          "problem": "تقارير متفرقة بين ملفات دون نموذج بيانات موحد أو مؤشرات واضحة.",
-          "built": "تصميم قاعدة بيانات علائقية باستخدام SQL Server وتطوير لوحة Excel تفاعلية لتحليل مؤشرات الأداء ورؤى الأعمال.",
-          "capabilities": [
-            "SQL Server",
-            "نمذجة البيانات",
-            "Excel",
-            "تطوير لوحات المعلومات",
-            "مؤشرات الأداء",
-            "رؤى الأعمال"
-          ],
-          "tech": [
-            "SQL Server",
-            "Excel",
-            "Power Query"
-          ],
-          "github": "",
-          "featured": false
-        },
-      ],
-    },
     education: {
       heading: "التعليم",
       kicker: "تدريب بيانات على أساس من العلوم السلوكية",
       items: [
-        { degree: "تحليل البيانات والذكاء الاصطناعي التطبيقي", school: "منحة الرواد الرقميين — ديجيليانز · وزارة الاتصالات والكلية الحربية", year: "ديسمبر 2025 – متوقع نوفمبر 2026", note: "تدريب تطبيقي مكثف على SQL و Python و Power BI والإحصاء والتعلم الآلي." },
+        { degree: "تحليل البيانات والذكاء الاصطناعي التطبيقي", school: "منحة الرواد الرقميين — ديجيليانز · وزارة الاتصالات والكلية الحربية", year: "ديسمبر 2025 – ديسمبر 2026", note: "تدريب تطبيقي مكثف على SQL و Python و Power BI والإحصاء والتعلم الآلي." },
         { degree: "بكالوريوس آداب – علم النفس", school: "جامعة الإسكندرية", year: "2019", note: "أساس للتحليل السلوكي والتفكير المرتكز على الإنسان ومناهج البحث." },
         { degree: "دبلوم العلاج المعرفي السلوكي", school: "معهد وطنية", year: "2019", note: "تقييم منظم وتتبع التقدم عبر مؤشرات سلوكية قابلة للقياس." },
       ],
@@ -774,11 +701,11 @@ export const translations = {
     },
     contact: {
       heading: "تواصل معي",
-      kicker: "متاح لفرص محلل بيانات مبتدئ وتحليل البيانات وذكاء الأعمال",
+      kicker: "متاح لفرص مهندس ذكاء اصطناعي ومحلل بيانات وذكاء الأعمال",
       blurb: "أسرع طريقة للتواصل هي البريد الإلكتروني أو لينكدإن. أرد عادةً خلال يوم.",
       emailCta: "أرسل بريداً",
       whatsappCta: "واتساب",
     },
-    footer: { rights: "جميع الحقوق محفوظة.", quickLinks: "روابط سريعة", contactInfo: "معلومات التواصل", tagline: "محلل بيانات مبتدئ • تحليل البيانات • ذكاء الأعمال" },
+    footer: { rights: "جميع الحقوق محفوظة.", quickLinks: "روابط سريعة", contactInfo: "معلومات التواصل", tagline: "محلل بيانات وذكاء اصطناعي • تحليل البيانات • الذكاء الاصطناعي التطبيقي" },
   },
 } as const;

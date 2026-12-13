@@ -7,12 +7,12 @@ type Project = (typeof import("@/lib/i18n").translations)["en"]["projects"]["ite
 
 function ProjectVisual({ project, featured }: { project: Project; featured: boolean }) {
   return (
-    <div className={`overflow-hidden rounded-xl border border-border bg-secondary ${featured ? "min-h-[190px]" : "min-h-[140px]"}`}>
+    <div className="self-start overflow-hidden rounded-xl border border-border bg-secondary">
       <img
-        src={project.image}
+        src={project.image.startsWith("/") ? `${import.meta.env.BASE_URL}${project.image.slice(1)}` : project.image}
         alt={project.imageAlt}
         loading="lazy"
-        className={`h-full w-full object-cover ${featured ? "min-h-[190px]" : "min-h-[140px]"}`}
+        className={`h-auto w-full object-cover ${featured ? "" : "aspect-[16/9]"}`}
       />
     </div>
   );
